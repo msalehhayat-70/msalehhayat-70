@@ -18,7 +18,7 @@
 
 ### Hi there! I'm **Muhammad Saleh Hayat** 👋
 
-9A passionate **BS Computer Science** undergraduate at **KICSIT Sub-Campus, IST Islamabad**, currently in my **7th Semester** with a **CGPA of 3.39**. I specialize in building intelligent web applications and autonomous AI systems that solve real-world problems.
+I am passionate **BS Computer Science** undergraduate at **KICSIT Sub-Campus, IST Islamabad**, currently in my **7th Semester** with a **CGPA of 3.39**. I specialize in building intelligent web applications and autonomous AI systems that solve real-world problems.
 
 </div>
 
