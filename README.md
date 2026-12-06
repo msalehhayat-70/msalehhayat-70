@@ -135,7 +135,7 @@ I am passionate **BS Computer Science** undergraduate at **KICSIT Sub-Campus, IS
 
 | 🏛️ Institution | 📚 Program | 📅 Semester | ⭐ CGPA |
 |:---:|:---:|:---:|:---:|
-| KICSIT Sub-Campus, IST — Islamabad | BS Computer Science | 6th Semester | **3.34 / 4.00** |
+| KICSIT Sub-Campus, IST — Islamabad | BS Computer Science | 7th Semester | **3.39 / 4.00** |
 
 </div>
 
